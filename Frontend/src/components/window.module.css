@@ -1,0 +1,126 @@
+:root {
+  --bg-dark: #111;
+  --bg-mid: #222;
+  --bg-card: #333;
+  --text-light: #fff;
+  --text-muted: aliceblue;
+  --text-dark: #111;
+  --accent-gold: #28cc0b;
+  --accent-gold-tint: rgb(76, 83, 74);
+  --shadow-strong: rgba(0, 0, 0, 0.7);
+  --shadow-stronger: rgba(0, 0, 0, 0.8);
+}
+
+/* Overlay */
+.window-overlay {
+  color: var(--text-muted);
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 2px;
+}
+
+/* Content */
+.window-content {
+  background: var(--bg-mid);
+  color: var(--text-light);
+  border-radius: 16px;
+  width: 80vw;
+  height: 95vh;
+  box-shadow: 0 6px 25px var(--shadow-strong);
+  padding: 20px;
+  overflow-y: hidden;
+  border: 1px solid var(--bg-card);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.window-content:hover {
+  transform: scale(1.01);
+  box-shadow: 0 8px 30px var(--shadow-stronger);
+}
+
+/* Close button */
+.close-button {
+  width: 80vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 10px 0;
+  background-color: var(--accent-gold-tint);
+  border: none;
+  color: var(--accent-gold);
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 0.6rem 0;
+  border-radius: 6px;
+  transition: background 0.3s ease, transform 0.2s ease, color 0.3s ease;
+  user-select: none;
+}
+
+.close-button:hover {
+  background-color: var(--accent-gold);
+  color: var(--text-dark);
+  transform: scale(1.01);
+}
+
+/* URL list */
+.url-list {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 12px;
+  margin-top: 12px;
+  user-select: none;
+}
+
+.url-item {
+  background-color: var(--bg-card);
+  color: var(--text-light);
+  border-radius: 6px;
+  padding: 8px 14px;
+  cursor: pointer;
+  text-align: center;
+  transition: background 0.3s ease, transform 0.25s ease, color 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
+  font-weight: 500;
+}
+
+.url-item:hover {
+  background-color: var(--accent-gold);
+  color: var(--text-dark);
+  transform: translateY(-2px) scale(1.05);
+}
+
+.active {
+  background: var(--accent-gold);
+  color: var(--text-dark);
+  transform: scale(1.15);
+}
+
+/* Media query for smaller screens */
+@media (max-width: 600px) {
+  .window-content {
+    width: 95vw;
+    height: 90vh;
+  }
+
+  .close-button {
+    width: 95vw;
+    font-size: 0.9rem;
+    padding: 0.5rem 0;
+  }
+
+  .url-list {
+    gap: 8px;
+    padding: 8px;
+  }
+
+  .url-item {
+    padding: 6px 12px;
+    font-size: 0.9rem;
+  }
+}

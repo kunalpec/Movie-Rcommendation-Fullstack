@@ -1,0 +1,133 @@
+/* 🎨 Global Variables */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+  --card-width: 230px;
+  --card-bg: #0a0a0a;
+  --card-bg-hover: #1a1a1a;
+
+  --text-light: #ffffff;
+  --text-muted: #a5a59b;
+  --font-family: 'Poppins', sans-serif;
+
+  --transition: 0.3s ease;
+  --shadow-hover: 0 6px 15px rgba(0, 0, 0, 0.7);
+
+  --watch-bg: linear-gradient(90deg, #0a0a0a, #2b2b2b, #0a0a0a);
+  --watch-bg-hover: linear-gradient(90deg, #1a1a1a, #3b3b3b, #1a1a1a);
+}
+
+/* 🔹 Movie Card */
+.movie-card {
+  display: flex;
+  flex-direction: column;
+  width: var(--card-width);
+  height: auto;
+  user-select: none;
+  cursor: pointer;
+  animation: popOut 0.9s ease-out forwards;
+  transition: transform var(--transition), box-shadow var(--transition);
+  margin-bottom: 0.94rem;
+  border-bottom: 1px solid var(--text-light);
+}
+
+.movie-card img {
+  width: auto;
+  height: auto;
+  object-fit: cover;
+  transition: transform var(--transition), filter var(--transition);
+}
+
+.movie-card:hover img {
+  filter: brightness(0.8);
+  transform: scale(0.99);
+}
+
+.movie-card:hover {
+  box-shadow: var(--shadow-hover);
+}
+
+/* 🔹 Watch Button */
+.watch {
+  color: var(--text-light);
+  font-weight: bold;
+  font-size: 1rem;
+  width: 100%;
+  padding: 0.4rem;
+  background: var(--watch-bg);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: background var(--transition), color var(--transition);
+}
+
+.watch:hover {
+  background: var(--watch-bg-hover);
+  color: var(--text-light);
+}
+
+.icon {
+  margin-right: 0.5rem;
+  font-size: 1rem;
+}
+
+/* 🔹 Title */
+.movie-card .title {
+  font-family: var(--font-family);
+  font-weight: bold;
+  font-size: 1rem;
+  padding: 0.5rem;
+  text-align: center;
+  color: var(--text-muted);
+  transition: color var(--transition);
+}
+
+.movie-card .title:hover {
+  color: var(--text-light);
+  text-shadow: #ffffff8c 0 0 3px;
+}
+
+/* 🔹 Animation */
+@keyframes popOut {
+  0% {
+    transform: scale(0.1);
+    opacity: 0;
+  }
+  60% {
+    transform: scale(1.03);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* 🔹 Responsive */
+@media (max-width: 880px) {
+  .movie-card {
+    --card-width: 180px;
+    margin: auto;
+  }
+  .movie-card img {
+    height: 250px;
+  }
+  .movie-card .title {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .movie-card {
+    --card-width: 140px;
+    margin: auto;
+  }
+  .movie-card img {
+    height: 200px;
+  }
+  .movie-card .title {
+    font-size: 0.8rem;
+  }
+}

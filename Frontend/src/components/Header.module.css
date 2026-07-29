@@ -1,0 +1,86 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  user-select: none;
+}
+
+/* Header container */
+.header-1 {
+  background: #0e0e0e;
+  height: 4.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2rem;
+  box-shadow: 0 2px 8px rgba(65, 65, 65, 0.6);
+}
+
+/* Brand logo */
+.brand {
+  color: #ffffff;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: 2.2rem;
+  letter-spacing: 0.2px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.brand:hover {
+  text-shadow: #3bff5e 0 0 5px;
+  transform: scale(1.05);
+}
+
+/* Navigation list */
+.ui-1 {
+  display: flex;
+  gap: 3.5rem;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 1rem;
+  list-style: none;
+}
+
+.ui-1 li a {
+  color: #ffffff;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  padding: 5px;
+}
+
+/* Hover + Active link */
+.ui-1 li a:hover,
+.ui-1 li a.active {
+  color: #3bff5e;
+  text-shadow: #3bff5e 0 0 5px;
+}
+
+/* Highlight part of logo */
+.coloring {
+  color: #3bff5e;
+}
+
+/* Responsive */
+@media (max-width: 880px) {
+  .header-1 {
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem;
+    height: auto;
+  }
+
+  .ui-1 {
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    justify-content: space-evenly;
+    margin-top: 0.8rem;
+    width: 100%;
+  }
+
+  .brand {
+    font-size: 1.8rem;
+    margin-bottom: 0.6rem;
+  }
+}

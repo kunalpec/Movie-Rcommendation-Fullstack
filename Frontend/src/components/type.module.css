@@ -1,0 +1,84 @@
+/* 🌍 Global reusable rules */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+  --primary-bg: #1c1c1c;
+  --primary-text: #f1f1f1;
+  --secondary-text: #a0a0a0;
+  --accent: #3bff5e;
+  --accent-hover: #32e652;
+  --border-color: #444;
+}
+
+/* 🔹 Container */
+.type-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 12px auto;
+  user-select: none;
+  width: 45%;
+
+}
+
+/* 🔹 Input */
+.type-container input {
+  flex: 1;
+  max-width: 80%;
+  padding: 12px 15px;
+  border: 1.5px solid var(--border-color);
+  font-size: 15px;
+  outline: none;
+  background-color: var(--primary-bg);
+  color: var(--primary-text);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.type-container input::placeholder {
+  color: var(--secondary-text);
+}
+
+.type-container input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 6px rgba(59, 255, 94, 0.4);
+}
+
+.type-container button {
+  padding: 12px 25px;
+  border: 2px solid #000;
+  position: relative;
+  left: -3px;
+  margin-left:30px ;
+  background-color: var(--accent);
+  color: #1a1a1a;
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.type-container button:hover {
+  background-color: var(--accent-hover);
+  transform: scale(1.03);
+}
+
+.type-container button:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 880px) {
+  .type-container {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .type-container input,
+  .type-container button {
+    width: 100%;
+    max-width: none;
+    margin: 6px 0;
+    left: 0; 
+  }
+}
