@@ -1,4 +1,7 @@
 ﻿# Movie Recommendation Full Stack App
+<img width="1902" height="907" alt="image" src="https://github.com/user-attachments/assets/d13b1fda-03fd-4094-91f6-65170054397b" />
+<img width="1901" height="906" alt="image" src="https://github.com/user-attachments/assets/812a40dc-0479-4dea-80b6-0ff4ac07eab6" />
+<img width="1900" height="905" alt="image" src="https://github.com/user-attachments/assets/d96c5959-76f1-4c0c-88cc-eb998d7853a3" />
 
 This project is a full-stack movie recommendation web app built with a React frontend and a Django backend. A user can search for a movie title, browse by genre, load more recommendation results, and open trailer-style video links for selected movies.
 
